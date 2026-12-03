@@ -1,8 +1,7 @@
 ﻿// Include the namespaces (code libraries) you need below.
-using System;
+// The namespace your code is in.
 using System.Numerics;
 
-// The namespace your code is in.
 namespace MohawkGame2D
 {
     /// <summary>
@@ -11,19 +10,27 @@ namespace MohawkGame2D
     public class Game
     {
         /// <summary>
-        ///     Setup runs once before the game loop begins.
-        /// </summary>
+        public Color  Background = new Color("6082B6");
+        public Vector2 position;
+        public Dialogue_Box dialogue_box = new Dialogue_Box();
+
+        public Texture2D Backdrop;
         public void Setup()
         {
-
+            Window.SetSize(1920, 1080);
+            Window.SetTitle("Can't Wait to Meet You");
+            Backdrop = Graphics.LoadTexture("Assets/Backdrop_Placeholder.jpg");
         }
 
-        /// <summary>
-        ///     Update runs every frame.
-        /// </summary>
         public void Update()
         {
+            Window.ClearBackground(Background);
 
+            //Draw the backdrop image 
+            Graphics.Draw(Backdrop,new Vector2(0,0), new Vector2(1920,1080));
+
+            //Draw the dialogue border 
+            dialogue_box.Update();
         }
     }
 
