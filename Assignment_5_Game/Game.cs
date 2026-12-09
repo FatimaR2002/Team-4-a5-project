@@ -32,8 +32,8 @@ namespace MohawkGame2D
             Window.SetSize(1920, 1080);
             Window.SetTitle("Can't Wait to Meet You");
 
-            Backdrop = Graphics.LoadTexture("Assets/backdrop.png");
-            BGM = Audio.LoadMusic("Assets/BGM.wav");
+            Backdrop = Graphics.LoadTexture("Assets/BGM.png");
+            BGM = Audio.LoadMusic("Assets/BGM_2.wav");
         }
 
         public void Update()
