@@ -5,7 +5,7 @@ using System.Text;
 
 namespace MohawkGame2D
 {
-    public class Dialogue_Box
+    public class Narrator_Dialogue_Box
     {
         public Color Box = new Color("800080");
         public Color details = new Color("E6E6FA");

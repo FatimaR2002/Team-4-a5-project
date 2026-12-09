@@ -19,10 +19,15 @@
     <PackageReference Include="Raylib-cs" Version="7.0.1" />
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Assets\" />
+    <Compile Update="Freddy_Dialogue_Box.cs">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
-    <None Update="Assets\Backdrop_Placeholder.jpg">
+    <None Update="Assets\backdrop.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Assets\BGM.wav">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
     <None Update="Assets\Toy_Freddy_Asset.png">
