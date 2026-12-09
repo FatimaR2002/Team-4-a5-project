@@ -533,12 +533,17 @@ namespace MohawkGame2D
                 Text.Draw("Foxy turns his attention to you.", new Vector2(0, 850));
             }
 
-            if (count == 1024)
-            {
+           
                 //Leave with Foxy choice here.
+                if (count == 1024)
+                {
+                DecisionBox8();
+                    Text.Draw("No, I want PIZZA!", new Vector2(460, 200));
+                    DecisionBox2();
+                    Text.Draw("*Remain Silent*", new Vector2(460, 800));
+                }
 
-
-            }
+            
 
             if (count == 1025)
             {
@@ -642,6 +647,92 @@ namespace MohawkGame2D
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
                 Text.Draw("Holding the cold steel against your colder 'robotic' temple.", new Vector2(0, 850));
+            }
+
+            if (count == 1132)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("His hands begin to shake.", new Vector2(0, 850));
+            }
+
+            if (count == 1133)
+            {
+                FreddyBox();
+                Text.Draw("Freddy:", new Vector2(830, 800));
+                Text.Draw("I...I can't do it...", new Vector2(0, 850));
+            }
+
+            if (count == 1134)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("He collapses to the floor next to you", new Vector2(0, 850));
+            }
+
+            if (count == 1135)
+            {
+                FreddyBox();
+                Text.Draw("Freddy:", new Vector2(830, 800));
+                Text.Draw("Do you still love me?", new Vector2(0, 850));
+            }
+
+            if (count == 1136)
+            {// choice 8 = good ending
+                DecisionBox8();
+                Text.Draw("I love you Freddy Fazbear", new Vector2(460, 200));
+                DecisionBox2();
+                Text.Draw("I could never love you Freddy Fazbear.", new Vector2(460, 800));
+                
+
+            }
+
+            if (count == 1137)
+            {
+                FreddyBox();
+                Text.Draw("Freddy:", new Vector2(830, 800));
+                Text.Draw("I see.", new Vector2(0, 850));
+            }
+
+            if (count == 1138)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Freddy Fazbear fucking explodes.", new Vector2(0, 850));
+            }
+
+
+            if (count == 1139)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("You monster...", new Vector2(0, 850));
+            }
+
+            if (count == 1140)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("You heartless monster...", new Vector2(0, 850));
+            }
+
+            if (count == 1141)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("You killed Freddy Fazbear.", new Vector2(0, 850));
+            }
+
+            if (count == 1142)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("All that is left is a pile of dust and a bowtie.", new Vector2(0, 850));
+            }
+
+            if (count == 1143)
+            {
+                ENDING5();
             }
 
             // Shoot Freddy route
@@ -839,7 +930,62 @@ namespace MohawkGame2D
                 Text.Draw("Freddy:", new Vector2(830, 800));
                 Text.Draw("Chica please take me back, I need you!", new Vector2(0, 850));
             }
-            //Leads to the branch where you get the option to leave with foxy
+            if (count == 229)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("You're so focused on Freddy Fazbear,", new Vector2(0, 850));
+            }
+            if (count == 230)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("900LBS, hunk of steel approaching from behind.", new Vector2(0, 850));
+            }
+            if (count == 231)
+            {
+                FoxyBox();
+                Text.Draw("Foxy:", new Vector2(830, 800));
+                Text.Draw("So this is where you've been.", new Vector2(0, 850));
+            }
+            if (count == 232)
+            {
+                FoxyBox();
+                Text.Draw("Foxy:", new Vector2(830, 800));
+                Text.Draw("Our children miss their father!", new Vector2(0, 850));
+            }
+            if (count == 233)
+            {
+                FoxyBox();
+                Text.Draw("Foxy:", new Vector2(830, 800));
+                Text.Draw("And here he is, confessing to another animatronic", new Vector2(0, 850));
+            }
+            if (count == 234)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Foxy grabs you by the throat", new Vector2(0, 850));
+            }
+
+            if (count == 235)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("And with one arm, throws you through a wall", new Vector2(0, 850));
+            }
+
+            if (count == 236)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("You die instantly upon impact", new Vector2(0, 850));
+            }
+
+            if (count == 237)
+            {
+                ENDING4();       
+            }
+
 
         }
 
@@ -1113,6 +1259,20 @@ namespace MohawkGame2D
             Draw.SetFillColor(1);
             Draw.Rectangle(0, 0, 1920, 1080);
             //shoot freddy ending
+        }
+
+        void ENDING4()
+        {
+            Draw.SetFillColor(1);
+            Draw.Rectangle(0, 0, 1920, 1080);
+            //Die from being thrown by Foxy ending
+        }
+
+        void ENDING5()
+        {
+            Draw.SetFillColor(1);
+            Draw.Rectangle(0, 0, 1920, 1080);
+            //You make freddy fazbear explode because you reject his love.
         }
     }
 }
