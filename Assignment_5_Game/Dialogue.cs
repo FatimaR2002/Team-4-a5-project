@@ -77,6 +77,11 @@ namespace MohawkGame2D
                     count += 100;
                 }
 
+                if (choice == 1000)
+                {
+                    count += 100;
+                }
+
 
 
                 // DO NOT ADD ANY ADDITIONAL 'count +=1;'
@@ -95,6 +100,34 @@ namespace MohawkGame2D
 
 
             }
+
+            if (count == 1025)
+            { choice = 0; }
+            if (count == 1024)
+            {
+                if (Input.IsKeyboardKeyPressed(KeyboardKey.Down))
+                {
+                    choice -= 8;
+                    if (choice > 0)
+                    { choice = 0; }
+                }
+            }
+
+            if (count == 2025)
+            { choice = 0; }
+            if (count == 1024)
+            {
+                if (Input.IsKeyboardKeyPressed(KeyboardKey.Up))
+                {
+                    choice += 8;
+                    if (choice > 8)
+                    { choice = 8; }
+                }
+            }
+
+
+
+
 
             // fixed the weird multiplication.
             //(Side Branch 1) Choice 1 (200)
@@ -215,6 +248,10 @@ namespace MohawkGame2D
                 }
             }
 
+
+
+
+
             // (Side Branch 2) Choice 6 (223)
             if (count == 228)
             { choice = 0; }
@@ -250,7 +287,11 @@ namespace MohawkGame2D
                     if (choice < 0)
                     { choice = 0; }
                 }
+
+
             }
+
+
             // Put New Choices ABOVE This TEXT.
 
 
@@ -264,6 +305,138 @@ namespace MohawkGame2D
 
         void DialogueTrunkTXT()
         {
+
+
+            //Freaky Foxy route 
+            if (count == 2023)
+            {
+                FoxyBox();
+                Text.Draw("Foxy:", new Vector2(830, 800));
+                Text.Draw("I beg your pardon?", new Vector2(0, 850));
+            }
+
+            if (count == 2024)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Beneath the foxes demeanor there is a blush", new Vector2(0, 850));
+            }
+
+            if (count == 2025)
+            {
+                FreddyBox();
+                Text.Draw("Freddy:", new Vector2(830, 800));
+                Text.Draw("Hey I'm right here!", new Vector2(0, 850));
+            }
+
+            if (count == 2026)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("You ignore Freddy.", new Vector2(0, 850));
+            }
+
+            if (count == 2027)
+            {
+                ChicaBox();
+                Text.Draw("Chica:", new Vector2(830, 800));
+                Text.Draw("Why don't you and I get a room?", new Vector2(0, 850));
+            }
+
+            if (count == 2028)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("You take each others hand, leaving freddy alone at the diner table...", new Vector2(0, 850));
+            }
+
+            if (count == 2029)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Later...", new Vector2(0, 850));
+            }
+
+            if (count == 2030)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("The two of you walk down the street, the sound of an icecream truck in the distance.", new Vector2(0, 850));
+            }
+
+            if (count == 2031)
+            {
+                ChicaBox();
+                Text.Draw("Chica:", new Vector2(830, 800));
+                Text.Draw("Lets get icecream!", new Vector2(0, 850));
+            }
+
+            if (count == 2032)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("The sound grows closer...", new Vector2(0, 850));
+            }
+
+            if (count == 2033)
+            {
+                FoxyBox();
+                Text.Draw("Foxy:", new Vector2(830, 800));
+                Text.Draw("That sounds-", new Vector2(0, 850));
+            }
+
+            if (count == 2034)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("A truck plows into foxy before crashing into a nearby lamp.", new Vector2(0, 850));
+            }
+
+            if (count == 2035)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("And.", new Vector2(0, 850));
+            }
+
+            if (count == 2034)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Outsteps.", new Vector2(0, 850));
+            }
+
+            if (count == 2035)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Freddy.", new Vector2(0, 850));
+            }
+
+            if (count == 2036)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Fucking.", new Vector2(0, 850));
+            }
+
+            if (count == 2037)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Fazbear.", new Vector2(0, 850));
+            }
+
+            if (count == 2037)
+            {
+                ENDING7();
+            }
+
+
+
+
+            //startpoint
+
             if (count == 1)
             {
                 NarratorBox();
@@ -432,7 +605,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("Freddy eyes light up, and he wastes not a moment. Pulling you further to the closest table", new Vector2(0, 850));
+                Text.Draw("Freddy eyes light up, and he wastes not a moment. Pulling you to the closest table", new Vector2(0, 850));
             }
             if (count == 1009)
             {
@@ -538,7 +711,7 @@ namespace MohawkGame2D
                 if (count == 1024)
                 {
                 DecisionBox8();
-                    Text.Draw("No, I want PIZZA!", new Vector2(460, 200));
+                    Text.Draw("Wow you are handsome", new Vector2(460, 200));
                     DecisionBox2();
                     Text.Draw("*Remain Silent*", new Vector2(460, 800));
                 }
@@ -549,7 +722,47 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("The two begin to bicker with one another.", new Vector2(0, 850));
+                Text.Draw("Freddyy turns his attention to you.", new Vector2(0, 850));
+            }
+
+            if (count == 1026)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Squeezing your hands, he turns to Foxy.", new Vector2(0, 850));
+            }
+
+            if (count == 1027)
+            {
+                FreddyBox();
+                Text.Draw("Freddy:", new Vector2(830, 800));
+                Text.Draw("There is no longer an 'our' children. We're done.", new Vector2(0, 850));
+            }
+
+            if (count == 1028)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Foxy turns to you, his eyes wide with disbelief.", new Vector2(0, 850));
+            }
+            
+            if (count == 1029)
+            {
+                FoxyBox();
+                Text.Draw("Foxy:", new Vector2(830, 800));
+                Text.Draw("YOU HOMEWRECKER.", new Vector2(0, 850));
+            }
+
+            if (count == 1030)
+            {
+                NarratorBox();
+                Text.Draw("Narrator:", new Vector2(830, 800));
+                Text.Draw("Freddy lunges over the table, devouring you whole.", new Vector2(0, 850));
+            }
+
+            if (count == 1030)
+            {
+                ENDING6();
             }
             // Glass Him Route
 
@@ -1273,6 +1486,20 @@ namespace MohawkGame2D
             Draw.SetFillColor(1);
             Draw.Rectangle(0, 0, 1920, 1080);
             //You make freddy fazbear explode because you reject his love.
+        }
+
+        void ENDING6()
+        {
+            Draw.SetFillColor(1);
+            Draw.Rectangle(0, 0, 1920, 1080);
+           //Foxy Vore ending. idk, don't judge
+        }
+
+        void ENDING7()
+        {
+            Draw.SetFillColor(1);
+            Draw.Rectangle(0, 0, 1920, 1080);
+            //Foxy Vore ending. idk, don't judge
         }
     }
 }
