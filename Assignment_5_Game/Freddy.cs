@@ -7,8 +7,8 @@ namespace MohawkGame2D
 {
     public class Freddy
     {
-        public Vector2 position = new Vector2(500,500);
-        public Vector2 size = new Vector2(60);
+        public Vector2 Fposition = new Vector2(400, 5);
+        public Vector2 size;
         public Vector2 scale; 
         public Texture2D Fredbear;
         public void Setup()
@@ -17,11 +17,9 @@ namespace MohawkGame2D
         }
         public void Update()
         {
-        }
-        public void Render()
-        {
-            Graphics.Draw(Fredbear, position);
-            Graphics.Draw(Fredbear, scale);
+            Graphics.Scale = 5.5f;
+            Graphics.Draw(Fredbear, Fposition);
+
         }
     }
 }
