@@ -9,6 +9,7 @@ namespace MohawkGame2D
 {
     public class Freddy_Dialogue_Box
     {
+
         public Color details = new Color("FAA0A0");
         public Color Box = new Color("C41E3A");
         public void Setup()
@@ -17,9 +18,9 @@ namespace MohawkGame2D
         public void Update()
         {
             //Functions 
-            Render();
+            RenderFredBox();
         }
-        public void Render()
+        public void RenderFredBox()
         {
             Draw.LineSize = 0;
             Draw.FillColor = Box;

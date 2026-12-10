@@ -14,32 +14,66 @@ namespace MohawkGame2D
 
         public int choice = 0;
 
+        public Color details = new Color("FAA0A0");
+        public Color Box = new Color("C41E3A");
+
+        public Color Box1 = new Color("800080");
+        public Color details1 = new Color("E6E6FA");
+
+        public Color details2 = new Color("F8C8DC");
+        public Color Box2 = new Color("FF69B4");
+
+        public Color details3 = new Color("#FFA500");
+        public Color Box3 = new Color("FF2500");
 
 
 
+        public Vector2 Fposition = new Vector2(400, 5);
+        public Vector2 size;
+        public Vector2 scale;
+        public Texture2D Fredbear;
 
-
-
+        public Texture2D BG;
+        public Vector2 BGposition;
 
         public void Setup()
-        { }
+        {
+            Fredbear = Graphics.LoadTexture("Assets/Toy_Freddy_Asset.png");
+            Graphics.LoadTexture("Assets/Title_Screen.png");
+
+
+            BG = Graphics.LoadTexture("Assets/Title_Screen.png");
+            RenderAssetTS();
+        }
         public void Update()
         {
-            Window.ClearBackground(Color.White);
+            
             DialogueTrunkTXT();
             RenderTXTBOX();
             DialogueBranch1();
             DialogueBranch2();
             DialogueBranch3();
+            RenderAssetTS();
 
 
             // debug txt - just for DEV... remove in the final game
             Text.Draw("Choice: " + choice.ToString() + ", Count: " + count.ToString(), new Vector2(10, 10));
+
+            Graphics.Scale = 1;
+            
+
+
         }
 
-
+        void RenderAssetTS()
+        {
+           
+            { Graphics.LoadTexture("Assets/Title_Screen.png"); }
+        }
         void RenderTXTBOX()
         {
+
+           
 
             if (Input.IsKeyboardKeyPressed(KeyboardKey.Space))
             {
@@ -125,6 +159,9 @@ namespace MohawkGame2D
                 }
             }
 
+
+            if (count == 0)
+            { Graphics.Draw(BG, BGposition); }
 
 
 
@@ -306,6 +343,8 @@ namespace MohawkGame2D
         void DialogueTrunkTXT()
         {
 
+
+           
 
             //Freaky Foxy route 
             if (count == 2023)
@@ -489,7 +528,7 @@ namespace MohawkGame2D
                 DecisionBox1();
                 Text.Draw("Fine.", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Leave*", new Vector2(460, 800));
+                Text.Draw("*Leave*", new Vector2(460, 500));
             }
             if (count == 8)
             {
@@ -540,7 +579,7 @@ namespace MohawkGame2D
                 DecisionBox3();
                 Text.Draw("Freddy I...", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Remain Silent*", new Vector2(460, 800));
+                Text.Draw("*Remain Silent*", new Vector2(460, 500));
             }
             if (count == 16)
             {
@@ -666,7 +705,7 @@ namespace MohawkGame2D
                 DecisionBox6();
                 Text.Draw("*Glass him*", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Try to leave", new Vector2(460, 800));
+                Text.Draw("*Try to leave", new Vector2(460, 500));
             }
 
             // Try to leave
@@ -713,7 +752,7 @@ namespace MohawkGame2D
                 DecisionBox8();
                     Text.Draw("Wow you are handsome", new Vector2(460, 200));
                     DecisionBox2();
-                    Text.Draw("*Remain Silent*", new Vector2(460, 800));
+                    Text.Draw("*Remain Silent*", new Vector2(460, 500));
                 }
 
             
@@ -844,7 +883,7 @@ namespace MohawkGame2D
                 DecisionBox7();
                 Text.Draw("*SHOOT*", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*DO NOT SHOOT*", new Vector2(460, 800));
+                Text.Draw("*DO NOT SHOOT*", new Vector2(460, 500));
 
             }
 
@@ -895,7 +934,7 @@ namespace MohawkGame2D
                 DecisionBox8();
                 Text.Draw("I love you Freddy Fazbear", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("I could never love you Freddy Fazbear.", new Vector2(460, 800));
+                Text.Draw("I could never love you Freddy Fazbear.", new Vector2(460, 500));
                 
 
             }
@@ -1098,7 +1137,7 @@ namespace MohawkGame2D
                 DecisionBox4();
                 Text.Draw("No, I want PIZZA!", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Remain Silent*", new Vector2(460, 800));
+                Text.Draw("*Remain Silent*", new Vector2(460, 500));
             }
             if (count == 223)
             {
@@ -1135,7 +1174,7 @@ namespace MohawkGame2D
                 DecisionBox5();
                 Text.Draw("FUCK YOU FREDDY FAZBEAR", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Remain Silent*", new Vector2(460, 800));
+                Text.Draw("*Remain Silent*", new Vector2(460, 500));
             }
             if (count == 228)
             {
@@ -1280,23 +1319,95 @@ namespace MohawkGame2D
         {
 
 
+            Draw.LineSize = 0;
+            Draw.FillColor = Box;
+            Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 300));
+
+            Draw.LineSize = 0;
+            Draw.FillColor = details1;
+            Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 30));
+            Draw.Rectangle(new Vector2(100, 1020), new Vector2(1720, 30));
+
+            Draw.Rectangle(new Vector2(100, 750), new Vector2(30, 300));
+            Draw.Rectangle(new Vector2(1790, 750), new Vector2(30, 300));
+
+            Draw.Rectangle(new Vector2(100, 750), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(1750, 750), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(100, 1000), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(1750, 1000), new Vector2(70, 50));
+
+            Draw.LineSize = 0;
+            Draw.FillColor = Box1;
+            //Make a for loop to draw the small squares in the top corners of the dialogue box
+
+            for (int i = 0; i < 2; i++)
             {
-                Draw.SetFillColor(100, 0, 100);
-                Draw.Rectangle(0, 800, 1920, 600);
+                //X Coordinate, make it move right every 1690 pixels 
+                int x = i * 1630;
+                Draw.Rectangle(new Vector2(130 + x, 770), new Vector2(30, 20));
+            }
+
+            Draw.LineSize = 0;
+            Draw.FillColor = Box1;
+            //Make a for loop to draw the small squares in the bottom corners of the dialogue box
+            for (int i = 0; i < 2; i++)
+            {
+                //X Coordinate, make it move right every 1690 pixels 
+                int x = i * 1630;
+                Draw.Rectangle(new Vector2(130 + x, 1010), new Vector2(30, 20));
             }
         }
         void ChicaBox()
         {
 
 
-            {
-                Draw.SetFillColor(200, 0, 100);
-                Draw.Rectangle(0, 800, 1920, 600);
+            Graphics.Scale = 5.5f;
+            Graphics.Draw(Fredbear, Fposition);
+
+            Draw.LineSize = 0;
+                Draw.FillColor = Box;
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 300));
+
+                Draw.LineSize = 0;
+                Draw.FillColor = details2;
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 30));
+                Draw.Rectangle(new Vector2(100, 1020), new Vector2(1720, 30));
+
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(30, 300));
+                Draw.Rectangle(new Vector2(1790, 750), new Vector2(30, 300));
+
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1750, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(100, 1000), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1750, 1000), new Vector2(70, 50));
+
+                Draw.LineSize = 0;
+                Draw.FillColor = Box2;
+                //Make a for loop to draw the small squares in the top corners of the dialogue box
+
+                for (int i = 0; i < 2; i++)
+                {
+                    //X Coordinate, make it move right every 1690 pixels 
+                    int x = i * 1630;
+                    Draw.Rectangle(new Vector2(130 + x, 770), new Vector2(30, 20));
+                }
+
+                Draw.LineSize = 0;
+                Draw.FillColor = Box;
+                //Make a for loop to draw the small squares in the bottom corners of the dialogue box
+                for (int i = 0; i < 2; i++)
+                {
+                    //X Coordinate, make it move right every 1690 pixels 
+                    int x = i * 1630;
+                    Draw.Rectangle(new Vector2(130 + x, 1010), new Vector2(30, 20));
+                }
             }
-        }
 
         void FoxyBox()
         {
+
+            Graphics.Scale = 5.5f;
+            Graphics.Draw(Fredbear, Fposition);
 
             {
                 Draw.SetFillColor(200, 0, 0);
@@ -1309,8 +1420,46 @@ namespace MohawkGame2D
 
 
             {
-                Draw.SetFillColor(200, 0, 0);
-                Draw.Rectangle(0, 800, 1920, 600);
+                Draw.LineSize = 0;
+                Draw.FillColor = Box;
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 300));
+
+                Draw.LineSize = 0;
+                Draw.FillColor = details;
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 30));
+                Draw.Rectangle(new Vector2(100, 1020), new Vector2(1720, 30));
+
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(30, 300));
+                Draw.Rectangle(new Vector2(1790, 750), new Vector2(30, 300));
+
+                Draw.Rectangle(new Vector2(100, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1750, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(100, 1000), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1750, 1000), new Vector2(70, 50));
+
+                Draw.LineSize = 0;
+                Draw.FillColor = Box;
+
+                Graphics.Scale = 5.5f;
+                Graphics.Draw(Fredbear, Fposition);
+                //Make a for loop to draw the small squares in the top corners of the dialogue box
+
+                for (int i = 0; i < 2; i++)
+                {
+                    //X Coordinate, make it move right every 1690 pixels 
+                    int x = i * 1630;
+                    Draw.Rectangle(new Vector2(130 + x, 770), new Vector2(30, 20));
+                }
+
+                Draw.LineSize = 0;
+                Draw.FillColor = Box;
+                //Make a for loop to draw the small squares in the bottom corners of the dialogue box
+                for (int i = 0; i < 2; i++)
+                {
+                    //X Coordinate, make it move right every 1690 pixels 
+                    int x = i * 1630;
+                    Draw.Rectangle(new Vector2(130 + x, 1010), new Vector2(30, 20));
+                }
             }
         }
 
@@ -1361,7 +1510,7 @@ namespace MohawkGame2D
                 Draw.SetFillColor(100);
             }
 
-            Draw.Rectangle(460, 800, 900, 140);
+            Draw.Rectangle(460, 500, 900, 140);
         }
         void DecisionBox4()
         {

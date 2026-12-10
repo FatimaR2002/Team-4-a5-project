@@ -11,7 +11,7 @@ namespace MohawkGame2D
     public class Game
     {
 
-        Start_Screen startscreen = new Start_Screen();
+      
         Dialogue dialogue = new Dialogue();
         ///Colours
         public Color Background = new Color("6082B6");
@@ -41,19 +41,20 @@ namespace MohawkGame2D
             Window.SetSize(1920, 1080);
             Window.SetTitle("Can't Wait to Meet You");
 
+            dialogue.Setup();
             Backdrop = Graphics.LoadTexture("Assets/BGM.png");
             BGM = Audio.LoadMusic("Assets/BGM_2.wav");
+           
 
             //Tracking Freddy Asset
             fredbear.Setup();
 
             //Tracking the Title Screen
             //TScreen.Setup();
-            Draw.SetFillColor(Color.White);
-            Draw.Rectangle(0, 0, 1920, 1080);
+           
+         
             Window.SetSize(1920, 1080);
-            startscreen.Setup();
-            dialogue.Setup();
+            
         }
 
         public void Update()
@@ -75,7 +76,7 @@ namespace MohawkGame2D
             BackgroundMusic();
             TitleScreen();
 
-            startscreen.Update();
+          
             dialogue.Update();
         }
         public void BackgroundMusic()
