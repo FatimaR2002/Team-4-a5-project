@@ -1463,12 +1463,16 @@ namespace MohawkGame2D
             if (choice == 1)
             {
                 // selected color
-                Draw.SetFillColor(200, 0, 100);
+
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
+                
             }
 
             Draw.Rectangle(460, 200, 900, 140);
@@ -1479,12 +1483,13 @@ namespace MohawkGame2D
         {
             if (choice == 2)
             {
-                // selected color
-                Draw.SetFillColor(200, 0, 100);
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
             }
 
@@ -1496,12 +1501,13 @@ namespace MohawkGame2D
         {
             if (choice == 0)
             {
-                // selected color
-                Draw.SetFillColor(200, 0, 100);
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
             }
 
@@ -1511,12 +1517,13 @@ namespace MohawkGame2D
         {
             if (choice == 4)
             {
-                // selected color
-                Draw.SetFillColor(200, 0, 100);
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
             }
 
@@ -1527,12 +1534,13 @@ namespace MohawkGame2D
         {
             if (choice == 5)
             {
-                // selected color
-                Draw.SetFillColor(200, 0, 100);
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
             }
 
@@ -1544,12 +1552,13 @@ namespace MohawkGame2D
         {
             if (choice == 6)
             {
-                // selected color
-                Draw.SetFillColor(200, 0, 100);
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
             }
 
@@ -1561,12 +1570,13 @@ namespace MohawkGame2D
         {
             if (choice == 7)
             {
-                // selected color
-                Draw.SetFillColor(200, 0, 100);
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
             }
 
@@ -1578,12 +1588,13 @@ namespace MohawkGame2D
         {
             if (choice == 8)
             {
-                // selected color
-                Draw.SetFillColor(200, 0, 100);
+                Draw.SetLineSize(5);
+                Draw.SetFillColor(0, 0, 250);
             }
             else
             {
                 // unselected color
+                Draw.SetLineSize(0);
                 Draw.SetFillColor(100);
             }
 
