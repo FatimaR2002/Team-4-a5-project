@@ -69,12 +69,12 @@ namespace MohawkGame2D
          
             TScreen.Update();
             //N_DialogueBox.Update();
-            F_DialogueBox.Update();
+           
             //C_DialogueBox.Update();
 
             //Functions
             BackgroundMusic();
-            TitleScreen();
+          
 
           
             dialogue.Update();

@@ -26,7 +26,7 @@ namespace MohawkGame2D
         public Color details3 = new Color("ff2500");
         public Color Box3 = new Color("#e69500");
 
-        public Vector2 Fposition = new Vector2(400, 5);
+        public Vector2 Fposition = new Vector2(960, 0);
         public Vector2 size;
         public Vector2 scale;
         public Texture2D Fredbear;
@@ -1398,9 +1398,11 @@ namespace MohawkGame2D
         }
         void ChicaBox()
         {
+            Graphics.Scale = 5.5f;
+            Graphics.Draw(Fredbear, Fposition);
 
 
-        
+
             Draw.LineSize = 0;
             Draw.FillColor = Box2;
             Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 300));
@@ -1447,6 +1449,8 @@ namespace MohawkGame2D
 
             {
 
+
+
                 Draw.LineSize = 0;
                 Draw.FillColor = Box3;
                 Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 300));
@@ -1492,6 +1496,8 @@ namespace MohawkGame2D
 
 
             {
+                  Graphics.Scale = 5.5f;
+                Graphics.Draw(Fredbear, Fposition);
 
                 Draw.LineSize = 0;
                 Draw.FillColor = Box;
