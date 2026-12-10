@@ -23,6 +23,9 @@ namespace MohawkGame2D
         public Color details2 = new Color("F8C8DC");
         public Color Box2 = new Color("FF69B4");
 
+        public Color details3 = new Color("ff2500");
+        public Color Box3 = new Color("#e69500");
+
         public Vector2 Fposition = new Vector2(400, 5);
         public Vector2 size;
         public Vector2 scale;
@@ -1356,21 +1359,21 @@ namespace MohawkGame2D
 
 
             Draw.LineSize = 0;
-            Draw.FillColor = Box;
-            Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 300));
+            Draw.FillColor = Box1;
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 300));
 
             Draw.LineSize = 0;
             Draw.FillColor = details1;
-            Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 30));
-            Draw.Rectangle(new Vector2(100, 1020), new Vector2(1720, 30));
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 30));
+            Draw.Rectangle(new Vector2(0, 1020), new Vector2(1920, 30));
 
-            Draw.Rectangle(new Vector2(100, 750), new Vector2(30, 300));
-            Draw.Rectangle(new Vector2(1790, 750), new Vector2(30, 300));
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(30, 300));
+            Draw.Rectangle(new Vector2(1900, 750), new Vector2(30, 300));
 
-            Draw.Rectangle(new Vector2(100, 750), new Vector2(70, 50));
-            Draw.Rectangle(new Vector2(1750, 750), new Vector2(70, 50));
-            Draw.Rectangle(new Vector2(100, 1000), new Vector2(70, 50));
-            Draw.Rectangle(new Vector2(1750, 1000), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(1860, 750), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(0, 1000), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(1860, 1000), new Vector2(70, 50));
 
             Draw.LineSize = 0;
             Draw.FillColor = Box1;
@@ -1397,28 +1400,72 @@ namespace MohawkGame2D
         {
 
 
-            Graphics.Scale = 5.5f;
-            Graphics.Draw(Fredbear, Fposition);
+        
+            Draw.LineSize = 0;
+            Draw.FillColor = Box2;
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 300));
 
             Draw.LineSize = 0;
-                Draw.FillColor = Box;
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 300));
+            Draw.FillColor = details2;
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 30));
+            Draw.Rectangle(new Vector2(0, 1020), new Vector2(1920, 30));
+
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(30, 300));
+            Draw.Rectangle(new Vector2(1900, 750), new Vector2(30, 300));
+
+            Draw.Rectangle(new Vector2(0, 750), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(1860, 750), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(0, 1000), new Vector2(70, 50));
+            Draw.Rectangle(new Vector2(1860, 1000), new Vector2(70, 50));
+
+            Draw.LineSize = 0;
+            Draw.FillColor = Box2;
+            //Make a for loop to draw the small squares in the top corners of the dialogue box
+
+            for (int i = 0; i < 2; i++)
+            {
+                //X Coordinate, make it move right every 1690 pixels 
+                int x = i * 1630;
+                Draw.Rectangle(new Vector2(130 + x, 770), new Vector2(30, 20));
+            }
+
+            Draw.LineSize = 0;
+            Draw.FillColor = Box2;
+            //Make a for loop to draw the small squares in the bottom corners of the dialogue box
+            for (int i = 0; i < 2; i++)
+            {
+                //X Coordinate, make it move right every 1690 pixels 
+                int x = i * 1630;
+                Draw.Rectangle(new Vector2(130 + x, 1010), new Vector2(30, 20));
+            }
+            }
+
+        void FoxyBox()
+        {
+
+           //plush goes here
+
+            {
 
                 Draw.LineSize = 0;
-                Draw.FillColor = details2;
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 30));
-                Draw.Rectangle(new Vector2(100, 1020), new Vector2(1720, 30));
-
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(30, 300));
-                Draw.Rectangle(new Vector2(1790, 750), new Vector2(30, 300));
-
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(70, 50));
-                Draw.Rectangle(new Vector2(1750, 750), new Vector2(70, 50));
-                Draw.Rectangle(new Vector2(100, 1000), new Vector2(70, 50));
-                Draw.Rectangle(new Vector2(1750, 1000), new Vector2(70, 50));
+                Draw.FillColor = Box3;
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 300));
 
                 Draw.LineSize = 0;
-                Draw.FillColor = Box2;
+                Draw.FillColor = details3;
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 30));
+                Draw.Rectangle(new Vector2(0, 1020), new Vector2(1920, 30));
+
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(30, 300));
+                Draw.Rectangle(new Vector2(1900, 750), new Vector2(30, 300));
+
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1860, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(0, 1000), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1860, 1000), new Vector2(70, 50));
+
+                Draw.LineSize = 0;
+                Draw.FillColor = Box3;
                 //Make a for loop to draw the small squares in the top corners of the dialogue box
 
                 for (int i = 0; i < 2; i++)
@@ -1429,7 +1476,7 @@ namespace MohawkGame2D
                 }
 
                 Draw.LineSize = 0;
-                Draw.FillColor = Box;
+                Draw.FillColor = Box3;
                 //Make a for loop to draw the small squares in the bottom corners of the dialogue box
                 for (int i = 0; i < 2; i++)
                 {
@@ -1438,17 +1485,6 @@ namespace MohawkGame2D
                     Draw.Rectangle(new Vector2(130 + x, 1010), new Vector2(30, 20));
                 }
             }
-
-        void FoxyBox()
-        {
-
-            Graphics.Scale = 5.5f;
-            Graphics.Draw(Fredbear, Fposition);
-
-            {
-                Draw.SetFillColor(200, 0, 0);
-                Draw.Rectangle(0, 800, 1920, 600);
-            }
         }
 
         void FreddyBox()
@@ -1456,28 +1492,26 @@ namespace MohawkGame2D
 
 
             {
+
                 Draw.LineSize = 0;
                 Draw.FillColor = Box;
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 300));
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 300));
 
                 Draw.LineSize = 0;
                 Draw.FillColor = details;
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(1720, 30));
-                Draw.Rectangle(new Vector2(100, 1020), new Vector2(1720, 30));
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(1920, 30));
+                Draw.Rectangle(new Vector2(0, 1020), new Vector2(1920, 30));
 
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(30, 300));
-                Draw.Rectangle(new Vector2(1790, 750), new Vector2(30, 300));
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(30, 300));
+                Draw.Rectangle(new Vector2(1900, 750), new Vector2(30, 300));
 
-                Draw.Rectangle(new Vector2(100, 750), new Vector2(70, 50));
-                Draw.Rectangle(new Vector2(1750, 750), new Vector2(70, 50));
-                Draw.Rectangle(new Vector2(100, 1000), new Vector2(70, 50));
-                Draw.Rectangle(new Vector2(1750, 1000), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(0, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1860, 750), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(0, 1000), new Vector2(70, 50));
+                Draw.Rectangle(new Vector2(1860, 1000), new Vector2(70, 50));
 
                 Draw.LineSize = 0;
                 Draw.FillColor = Box;
-
-                Graphics.Scale = 5.5f;
-                Graphics.Draw(Fredbear, Fposition);
                 //Make a for loop to draw the small squares in the top corners of the dialogue box
 
                 for (int i = 0; i < 2; i++)
