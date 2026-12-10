@@ -36,6 +36,9 @@
     <None Update="Assets\BGM_2.wav">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="Assets\Title_Screen.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
     <None Update="Assets\Toy_Freddy_Asset.png">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>

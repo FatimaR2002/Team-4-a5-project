@@ -21,12 +21,16 @@ namespace MohawkGame2D
         public Freddy_Dialogue_Box F_DialogueBox = new Freddy_Dialogue_Box();
         public Chica_Dialogue_Box C_DialogueBox = new Chica_Dialogue_Box();
 
-       
+        //Title Screen 
+        public TitleScreen TScreen = new TitleScreen();
         public Freddy fredbear = new Freddy();
 
         //Music and Graphics
         public Music BGM;
         public Texture2D Backdrop;
+
+        //ints, bools
+        public int timer = 0;
         public void Setup()
         {
             Window.SetSize(1920, 1080);
@@ -35,7 +39,11 @@ namespace MohawkGame2D
             Backdrop = Graphics.LoadTexture("Assets/BGM.png");
             BGM = Audio.LoadMusic("Assets/BGM_2.wav");
 
+            //Tracking Freddy Asset
             fredbear.Setup();
+
+            //Tracking the Title Screen
+            TScreen.Setup();
         }
 
         public void Update()
@@ -47,6 +55,7 @@ namespace MohawkGame2D
             Graphics.Draw(Backdrop, BGposition);
 
             fredbear.Update();
+            TScreen.Update();
 
 
             //Dialogue Boxes for Chica, Narrator and Freddy
@@ -54,9 +63,9 @@ namespace MohawkGame2D
             F_DialogueBox.Update();
             //C_DialogueBox.Update();
 
-
             //Functions
             BackgroundMusic();
+            TitleScreen();
         }
         public void BackgroundMusic()
         {    //Start Playing Music if it is not playing 
@@ -68,6 +77,10 @@ namespace MohawkGame2D
         }
         public void FreddyAsset()
         {
+        }
+        public void TitleScreen()
+        {
+
         }
     }
 
