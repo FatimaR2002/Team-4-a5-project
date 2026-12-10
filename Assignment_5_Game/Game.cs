@@ -43,7 +43,7 @@ namespace MohawkGame2D
             fredbear.Setup();
 
             //Tracking the Title Screen
-            TScreen.Setup();
+            //TScreen.Setup();
         }
 
         public void Update()
