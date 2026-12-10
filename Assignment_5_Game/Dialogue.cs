@@ -461,9 +461,15 @@ namespace MohawkGame2D
                 Text.Draw("Fazbear.", new Vector2(0, 850));
             }
 
-            if (count == 2037)
+            if (count == 2038)
             {
                 ENDING7();
+                Draw.SetFillColor(250);
+                Text.Draw("Revenge Ending", new Vector2(460, 200));
+                Draw.SetFillColor(250);
+                Text.Draw("Never get on his bad side.", new Vector2(460, 800));
+                if (count == 2039)
+                { count -= 2039; }
             }
 
 
@@ -627,7 +633,11 @@ namespace MohawkGame2D
             if (count == 23)
             {
                 ENDING1();
+                Text.Draw("Emotional Abuse Ending:", new Vector2(460, 200));         
+                Text.Draw("You bring out the worst in him.", new Vector2(460, 800));
             }
+            if (count == 24)
+            { count -= 24; }
 
 
         }
@@ -797,6 +807,13 @@ namespace MohawkGame2D
             if (count == 1030)
             {
                 ENDING6();
+                Draw.SetFillColor(250);
+                Text.Draw("Vore Ending?:", new Vector2(460, 200));
+                Draw.SetFillColor(250);
+                Text.Draw("Don't ask.", new Vector2(460, 800));
+
+                if (count == 1031)
+                { count -= 1031;  }
             }
             // Glass Him Route
 
@@ -980,6 +997,12 @@ namespace MohawkGame2D
             if (count == 1143)
             {
                 ENDING5();
+                Draw.SetFillColor(250);
+                Text.Draw("Explosive Ending:", new Vector2(460, 200));
+                Draw.SetFillColor(250);
+                Text.Draw("Self-explanitory.", new Vector2(460, 800));
+                if (count == 0)
+                { count -= 1143; }
             }
 
             // Shoot Freddy route
@@ -1079,7 +1102,14 @@ namespace MohawkGame2D
             if (count == 1243)
             {
                 ENDING3();
+                Draw.SetFillColor(250);
+                Text.Draw("Murder Ending:", new Vector2(460, 200));
+                Draw.SetFillColor(250);
+                Text.Draw("...", new Vector2(460, 800));
             }
+
+            if (count == 1244)
+            { count -= 1243; }
         }
         
 
@@ -1230,7 +1260,13 @@ namespace MohawkGame2D
 
             if (count == 237)
             {
-                ENDING4();       
+                ENDING4();
+                Draw.SetFillColor(250);
+                Text.Draw("Violence Ending:", new Vector2(460, 200));
+                Draw.SetFillColor(250);
+                Text.Draw("No Paramedics do not arrive in time.", new Vector2(460, 800));
+                if (count == 238)
+                { count -= 238;  }
             }
 
 
@@ -1303,7 +1339,12 @@ namespace MohawkGame2D
             if (count == 337)
             {
                 ENDING2();
+                Text.Draw("Abuse Ending:", new Vector2(460, 200));
+
+                Text.Draw("Do not get on his bad side.", new Vector2(460, 800));
             }
+            if (count == 338)
+            { count -= 338; }
         }
 
 
@@ -1604,57 +1645,66 @@ namespace MohawkGame2D
 
         void ENDING1()
         {
-            Draw.SetFillColor(1);
+            Draw.SetFillColor(250, 0, 100);
             Draw.Rectangle(0, 0, 1920, 1080);
             //This is a bad end where Freddy leaves in tears.
             //struggling with how to get it working, will come back to this later. Need to finsih all branches.
-
-
+         
+          
         }
 
         void ENDING2()
         {
-            Draw.SetFillColor(1);
+            Draw.SetFillColor(250, 0, 100);
             Draw.Rectangle(0, 0, 1920, 1080);
             //This is a bad end where Freddy leaves in tears.
             //struggling with how to get it working, will come back to this later. Need to finsih all branches.
-
+          
+            Text.Draw("Abuse Ending:", new Vector2(460, 200));
+         
+            Text.Draw("Do not get on his bad side.", new Vector2(460, 800));
 
         }
 
         void ENDING3()
         {
-            Draw.SetFillColor(1);
+            Draw.SetFillColor(250, 0, 100);
             Draw.Rectangle(0, 0, 1920, 1080);
             //shoot freddy ending
+           
         }
 
         void ENDING4()
         {
-            Draw.SetFillColor(1);
+            Draw.SetFillColor(250, 0, 100);
             Draw.Rectangle(0, 0, 1920, 1080);
             //Die from being thrown by Foxy ending
+         
         }
 
         void ENDING5()
         {
-            Draw.SetFillColor(1);
+            Draw.SetFillColor(250, 0, 100);
             Draw.Rectangle(0, 0, 1920, 1080);
             //You make freddy fazbear explode because you reject his love.
+         
         }
 
         void ENDING6()
         {
-            Draw.SetFillColor(1);
+            Draw.SetFillColor(250, 0, 100);
             Draw.Rectangle(0, 0, 1920, 1080);
-           //Foxy Vore ending. idk, don't judge
+            //Foxy Vore ending. idk, don't judge
+           
         }
 
         void ENDING7()
         {
-            Draw.SetFillColor(1);
+
+            //Revenge/Icecream ending
+
+            Draw.SetFillColor(250, 0, 100);
             Draw.Rectangle(0, 0, 1920, 1080);
-            //Foxy Vore ending. idk, don't judge
         }
     }
 }
