@@ -46,6 +46,11 @@ namespace MohawkGame2D
 
             //Tracking the Title Screen
             //TScreen.Setup();
+            Draw.SetFillColor(Color.White);
+            Draw.Rectangle(0, 0, 1920, 1080);
+            Window.SetSize(1920, 1080);
+            startscreen.Setup();
+            dialogue.Setup();
         }
 
         public void Update()
