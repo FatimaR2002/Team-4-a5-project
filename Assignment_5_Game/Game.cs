@@ -10,6 +10,9 @@ namespace MohawkGame2D
     /// </summary>
     public class Game
     {
+
+        Start_Screen startscreen = new Start_Screen();
+        Dialogue dialogue = new Dialogue();
         ///Colours
         public Color Background = new Color("6082B6");
 
@@ -71,6 +74,9 @@ namespace MohawkGame2D
             //Functions
             BackgroundMusic();
             TitleScreen();
+
+            startscreen.Update();
+            dialogue.Update();
         }
         public void BackgroundMusic()
         {    //Start Playing Music if it is not playing 
