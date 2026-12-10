@@ -23,11 +23,6 @@ namespace MohawkGame2D
         public Color details2 = new Color("F8C8DC");
         public Color Box2 = new Color("FF69B4");
 
-        public Color details3 = new Color("#FFA500");
-        public Color Box3 = new Color("FF2500");
-
-
-
         public Vector2 Fposition = new Vector2(400, 5);
         public Vector2 size;
         public Vector2 scale;
@@ -161,7 +156,7 @@ namespace MohawkGame2D
 
 
             if (count == 0)
-            { Graphics.Draw(BG, BGposition); }
+            { Graphics.Draw(BG, BGposition);}
 
 
 
@@ -528,7 +523,7 @@ namespace MohawkGame2D
                 DecisionBox1();
                 Text.Draw("Fine.", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Leave*", new Vector2(460, 500));
+                Text.Draw("*Leave*", new Vector2(460, 800));
             }
             if (count == 8)
             {
@@ -579,7 +574,7 @@ namespace MohawkGame2D
                 DecisionBox3();
                 Text.Draw("Freddy I...", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Remain Silent*", new Vector2(460, 500));
+                Text.Draw("*Remain Silent*", new Vector2(460, 800));
             }
             if (count == 16)
             {
@@ -705,7 +700,7 @@ namespace MohawkGame2D
                 DecisionBox6();
                 Text.Draw("*Glass him*", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Try to leave", new Vector2(460, 500));
+                Text.Draw("*Try to leave", new Vector2(460, 800));
             }
 
             // Try to leave
@@ -752,7 +747,7 @@ namespace MohawkGame2D
                 DecisionBox8();
                     Text.Draw("Wow you are handsome", new Vector2(460, 200));
                     DecisionBox2();
-                    Text.Draw("*Remain Silent*", new Vector2(460, 500));
+                    Text.Draw("*Remain Silent*", new Vector2(460, 800));
                 }
 
             
@@ -883,7 +878,7 @@ namespace MohawkGame2D
                 DecisionBox7();
                 Text.Draw("*SHOOT*", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*DO NOT SHOOT*", new Vector2(460, 500));
+                Text.Draw("*DO NOT SHOOT*", new Vector2(460, 800));
 
             }
 
@@ -934,7 +929,7 @@ namespace MohawkGame2D
                 DecisionBox8();
                 Text.Draw("I love you Freddy Fazbear", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("I could never love you Freddy Fazbear.", new Vector2(460, 500));
+                Text.Draw("I could never love you Freddy Fazbear.", new Vector2(460, 800));
                 
 
             }
@@ -1137,7 +1132,7 @@ namespace MohawkGame2D
                 DecisionBox4();
                 Text.Draw("No, I want PIZZA!", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Remain Silent*", new Vector2(460, 500));
+                Text.Draw("*Remain Silent*", new Vector2(460, 800));
             }
             if (count == 223)
             {
@@ -1174,7 +1169,7 @@ namespace MohawkGame2D
                 DecisionBox5();
                 Text.Draw("FUCK YOU FREDDY FAZBEAR", new Vector2(460, 200));
                 DecisionBox2();
-                Text.Draw("*Remain Silent*", new Vector2(460, 500));
+                Text.Draw("*Remain Silent*", new Vector2(460, 800));
             }
             if (count == 228)
             {
@@ -1510,7 +1505,7 @@ namespace MohawkGame2D
                 Draw.SetFillColor(100);
             }
 
-            Draw.Rectangle(460, 500, 900, 140);
+            Draw.Rectangle(460, 800, 900, 140);
         }
         void DecisionBox4()
         {

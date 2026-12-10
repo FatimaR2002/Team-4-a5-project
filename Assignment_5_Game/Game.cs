@@ -47,7 +47,7 @@ namespace MohawkGame2D
            
 
             //Tracking Freddy Asset
-            fredbear.Setup();
+          
 
             //Tracking the Title Screen
             //TScreen.Setup();
@@ -66,7 +66,7 @@ namespace MohawkGame2D
             Graphics.Draw(Backdrop, BGposition);
 
             //Updates for Classes 
-            fredbear.Update();
+         
             TScreen.Update();
             //N_DialogueBox.Update();
             F_DialogueBox.Update();
