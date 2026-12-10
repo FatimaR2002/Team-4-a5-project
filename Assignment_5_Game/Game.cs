@@ -23,6 +23,8 @@ namespace MohawkGame2D
 
         //Title Screen 
         public TitleScreen TScreen = new TitleScreen();
+
+        //Freddy Asset
         public Freddy fredbear = new Freddy();
 
         //Music and Graphics
@@ -54,11 +56,9 @@ namespace MohawkGame2D
             Graphics.Scale = 1f;
             Graphics.Draw(Backdrop, BGposition);
 
+            //Updates for Classes 
             fredbear.Update();
             TScreen.Update();
-
-
-            //Dialogue Boxes for Chica, Narrator and Freddy
             //N_DialogueBox.Update();
             F_DialogueBox.Update();
             //C_DialogueBox.Update();
