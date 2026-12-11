@@ -55,8 +55,7 @@ namespace MohawkGame2D
 
 
             // debug txt - just for DEV... remove in the final game
-            Text.Draw("Choice: " + choice.ToString() + ", Count: " + count.ToString(), new Vector2(10, 10));
-
+          
             Graphics.Scale = 1;
             
 
