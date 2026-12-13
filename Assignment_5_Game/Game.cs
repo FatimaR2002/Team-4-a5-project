@@ -11,8 +11,9 @@ namespace MohawkGame2D
     public class Game
     {
 
-      
+      //Dialogue Class
         Dialogue dialogue = new Dialogue();
+
         ///Colours
         public Color Background = new Color("6082B6");
 
@@ -84,7 +85,7 @@ namespace MohawkGame2D
             if (Audio.IsPlaying(BGM) == false)
             {
                 Audio.Play(BGM);
-                Audio.SetVolume(BGM, 0.070f);
+                Audio.SetVolume(BGM, 0.6f);
             }
         }
         public void FreddyAsset()
