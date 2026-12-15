@@ -11,6 +11,7 @@ The game currently has **6** endings to unlock.
 
 # Contributers
 **Jeremiah**: The main programmer (Branching choices, scene changer, dialogue, different Game endings) 
+
 **Fatima**: Leader, Assets (Graphics, Sounds), UI Text box, Background and Title Screen, README writer, branch maker, GitHub repository.
 
 
