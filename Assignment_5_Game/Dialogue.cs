@@ -383,7 +383,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("You take each others hand, leaving freddy alone at the diner table...", new Vector2(0, 850));
+                Text.Draw("You take each others hand, leaving Freddy alone at the diner table...", new Vector2(0, 850));
             }
 
             if (count == 2029)
@@ -397,14 +397,14 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("The two of you walk down the street, the sound of an icecream truck in the distance.", new Vector2(0, 850));
+                Text.Draw("The two of you walk down the street, the sound of an ice cream truck in the distance.", new Vector2(0, 850));
             }
 
             if (count == 2031)
             {
                 ChicaBox();
                 Text.Draw("Chica:", new Vector2(830, 800));
-                Text.Draw("Lets get icecream!", new Vector2(0, 850));
+                Text.Draw("Lets get ice cream!", new Vector2(0, 850));
             }
 
             if (count == 2032)
@@ -505,7 +505,7 @@ namespace MohawkGame2D
             {
                 ChicaBox();
                 Text.Draw("Chica:", new Vector2(830, 800));
-                Text.Draw("Kuya-Freddy", new Vector2(0, 850));
+                Text.Draw("Onii-Freddy", new Vector2(0, 850));
 
             }
             if (count == 4)
@@ -537,7 +537,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("Before you can react the bear preforms several backflips, landing behind you.", new Vector2(0, 850));
+                Text.Draw("Before you can react the bear performs several backflips, landing behind you.", new Vector2(0, 850));
             }
 
             if (count == 9)
@@ -606,7 +606,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("Freddy shoots up from his seat, his usually rosey cheeks now stained with tears.", new Vector2(0, 850));
+                Text.Draw("Freddy shoots up from his seat, his usually rosy cheeks now stained with tears.", new Vector2(0, 850));
             }
             if (count == 20)
             {
@@ -630,7 +630,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("Before you can react, the animatronic darts out the reasurant", new Vector2(0, 850));
+                Text.Draw("Before you can react, the animatronic darts out the restaurant", new Vector2(0, 850));
             }
             if (count == 23)
             {
@@ -699,13 +699,13 @@ namespace MohawkGame2D
             {
                 FreddyBox();
                 Text.Draw("Freddy:", new Vector2(830, 800));
-                Text.Draw("What you saw between foxy and I wasn't...", new Vector2(0, 850));
+                Text.Draw("What you saw between Foxy and I wasn't...", new Vector2(0, 850));
             }
             if (count == 1017)
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("Foxy bursts through the reasturant doors.", new Vector2(0, 850));
+                Text.Draw("Foxy bursts through the restaurant doors.", new Vector2(0, 850));
             }
             if (count == 1018)
             {
@@ -735,7 +735,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("The animatronic fox blocks your path", new Vector2(0, 850));
+                Text.Draw("The animatronic Fox blocks your path", new Vector2(0, 850));
             }
 
             if (count == 1022)
@@ -859,7 +859,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("The bear reaches into his tiny tophat revealing a *GENERIC BIG ASS GUN*", new Vector2(0, 850));
+                Text.Draw("The bear reaches into his tiny top hat revealing a *GENERIC BIG ASS GUN*", new Vector2(0, 850));
             }
 
 
@@ -867,7 +867,7 @@ namespace MohawkGame2D
             {
                 FoxyBox();
                 Text.Draw("Foxy:", new Vector2(830, 800));
-                Text.Draw("...avenge...", new Vector2(0, 850));
+                Text.Draw("...Avenge...", new Vector2(0, 850));
             }
 
 
@@ -1027,7 +1027,7 @@ namespace MohawkGame2D
             {
                 NarratorBox();
                 Text.Draw("Narrator:", new Vector2(830, 800));
-                Text.Draw("The bear stumbles back, black liquid pooling at his.", new Vector2(0, 850));
+                Text.Draw("The bear stumbles back, black liquid pooling from his chest.", new Vector2(0, 850));
             }
 
             if (count == 1233)
