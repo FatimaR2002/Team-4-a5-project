@@ -36,7 +36,7 @@ namespace MohawkGame2D
 
         public void Setup()
         {
-            Fredbear = Graphics.LoadTexture("Assets/Toy_Freddy_Asset.png");
+            Fredbear = Graphics.LoadTexture("Assets/freddy.png");
             Graphics.LoadTexture("Assets/Title_Screen.png");
 
 
